@@ -1,0 +1,17 @@
+# webMethods system packages (track only your own)
+Wm*/
+Default/
+WxSocketAdapter/
+
+# Runtime artifacts
+**/logs/
+**/replicate/
+**/config/local/
+**/tmp/
+**/*.log
+**/*.lck
+**/*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
